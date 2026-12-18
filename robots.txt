@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://henriettealowakinnou.github.io/sitemap.xml
